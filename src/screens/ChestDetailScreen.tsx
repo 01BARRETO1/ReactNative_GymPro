@@ -1,6 +1,6 @@
 import { View, Text, StyleSheet } from 'react-native';
 
-export default function detalles() {
+export default function ChestDetailScreen() {
   return (
     <View style={styles.container}>
       <Text>Detalles</Text>
