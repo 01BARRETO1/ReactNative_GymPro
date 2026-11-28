@@ -2,12 +2,17 @@ import { createDrawerNavigator } from "@react-navigation/drawer";
 import SettingsScreen from "../SettingsScreen";
 import TabNavigator from "./TabNavigator";
 
+
+
 const Drawer = createDrawerNavigator();
 
-import { View, Text, StyleSheet } from 'react-native';
+import { View, Text, StyleSheet, Button } from 'react-native';
 
 export default function DrawerNavigator() {
   return (
+
+
+
     <Drawer.Navigator initialRouteName="Configuration">
 
         <Drawer.Screen
