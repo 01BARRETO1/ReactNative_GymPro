@@ -11,7 +11,7 @@ export default function TabNavigator() {
   return (
     
     <Tab.Navigator screenOptions={({route})=>({
-        headerShown:false,
+        headerShown:true,
         tabBarIcon: ({focused, color, size})=>{
             let iconName: any = 'List';
 
@@ -23,7 +23,7 @@ export default function TabNavigator() {
             return <Ionicons name={iconName} size={size} color={color}/>
         },
         tabBarActiveTintColor: '#213092',
-        tabBarInactiveTintColor: '#f0f405cd'
+        tabBarInactiveTintColor: '#d4d4cb'
     })}>
       <Tab.Screen
             name='RutinasTab'

@@ -1,13 +1,24 @@
-import { View, Text, StyleSheet } from 'react-native';
+import { View, Text, StyleSheet, Button } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import ChestDetailScreen from './ChestDetailScreen';
 
-export default function RoutineListScreen() {
+export default function RoutineListScreen({navigation}: any) {
   return (
-    <View style={styles.container}>
-      <Text>Rutinas</Text>
-    </View>
+    <SafeAreaView>
+        <View style={styles.container}>
+      
+      <Button
+        title='Ver Rutina de Pecho'
+        onPress={()=> navigation.navigate('detail')} 
+      />
+    </View> 
+    </SafeAreaView>
+    
   );
 }
 
 const styles = StyleSheet.create({
-  container: {},
+  container: {
+    
+  },
 });
