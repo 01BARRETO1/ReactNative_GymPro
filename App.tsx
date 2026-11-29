@@ -20,6 +20,7 @@ export default function App() {
   return (
     <NavigationContainer>
         <Stack.Navigator initialRouteName='MainDrawer'>
+          
             <Stack.Screen
                 name='MainDrawer'
                 component={DrawerNavigator}
@@ -29,7 +30,7 @@ export default function App() {
             <Stack.Screen
                 name='detail'
                 component={ChestDetailScreen}
-                options={{title:'Detalles'}}
+                options={{title:'Rutina de pecho' , headerShown:true}}
             />
         </Stack.Navigator>
     </NavigationContainer>
@@ -39,7 +40,7 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#fff',
+    backgroundColor: '#840d0d',
     alignItems: 'center',
     justifyContent: 'center',
   },

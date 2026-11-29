@@ -4,15 +4,16 @@ import ChestDetailScreen from './ChestDetailScreen';
 
 export default function RoutineListScreen({navigation}: any) {
   return (
-    <SafeAreaView>
-        <View style={styles.container}>
+    
+    
+        <View style={styles.container} >
       
       <Button
         title='Ver Rutina de Pecho'
         onPress={()=> navigation.navigate('detail')} 
       />
     </View> 
-    </SafeAreaView>
+    
     
   );
 }
