@@ -9,6 +9,8 @@ import { StyleSheet, Text, View } from 'react-native';
 
 import 'react-native-gesture-handler'
 
+import { RoutineProvider } from './src/screens/AddRoutineScreen';
+
 export type RootStackParamList = {
   MainDrawer: undefined,
   detail: undefined
@@ -18,22 +20,24 @@ const Stack = createNativeStackNavigator<RootStackParamList>();
 
 export default function App() {
   return (
-    <NavigationContainer>
+    <RoutineProvider>
+      <NavigationContainer>
         <Stack.Navigator initialRouteName='MainDrawer'>
-          
-            <Stack.Screen
-                name='MainDrawer'
-                component={DrawerNavigator}
-                options={{headerShown:false}}
-            />
 
-            <Stack.Screen
-                name='detail'
-                component={ChestDetailScreen}
-                options={{title:'Rutina de pecho' , headerShown:true}}
-            />
+          <Stack.Screen
+            name='MainDrawer'
+            component={DrawerNavigator}
+            options={{ headerShown: false }}
+          />
+
+          <Stack.Screen
+            name='detail'
+            component={ChestDetailScreen}
+            options={{ title: 'Rutina de pecho', headerShown: true }}
+          />
         </Stack.Navigator>
-    </NavigationContainer>
+      </NavigationContainer>
+    </RoutineProvider>
   );
 }
 
