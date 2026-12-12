@@ -9,7 +9,7 @@ import { StyleSheet, Text, View } from 'react-native';
 
 import 'react-native-gesture-handler'
 
-import { RoutineProvider } from './src/screens/AddRoutineScreen';
+import { RoutineProvider } from './src/context/RoutineContext';
 
 export type RootStackParamList = {
   MainDrawer: undefined,
