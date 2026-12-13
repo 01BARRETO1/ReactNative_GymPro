@@ -14,13 +14,7 @@ export default function RoutineListScreen({ navigation }: any) {
   return (
 
     <SafeAreaView style={styles.safeArea}>
-  <View style={styles.header}>
-    <TouchableOpacity
-      style={styles.addButton}
-      onPress={() => navigation.navigate('AddRoutine')}>
-      <Ionicons name="add-circle-outline" size={32} color="#2563EB" />
-    </TouchableOpacity>
-  </View>
+      
 
   <FlatList
     data={routines}
@@ -34,7 +28,7 @@ export default function RoutineListScreen({ navigation }: any) {
           </Text>
 
           <Text style={styles.detail}>
-            💪 {item.muscleGroup}
+            {item.muscleGroup}
           </Text>
 
           <Text style={styles.detail}>
@@ -46,7 +40,7 @@ export default function RoutineListScreen({ navigation }: any) {
           <TouchableOpacity
             style={styles.iconButton}
             onPress={() =>
-              navigation.navigate('Detail', { id: item.id })
+              navigation.navigate('detail', { id: item.id })
             }>
             <Fontisto name="eye" size={22} color="#3B82F6" />
           </TouchableOpacity>
@@ -91,10 +85,10 @@ const styles = StyleSheet.create({
   },
 
   header: {
-    alignItems: 'flex-end',
-    paddingHorizontal: 20,
-    paddingVertical: 10,
-  },
+  alignItems: 'center',
+  paddingHorizontal: 20,
+  paddingVertical: 10,
+},
 
   addButton: {
     backgroundColor: '#DBEAFE',
@@ -149,4 +143,11 @@ const styles = StyleSheet.create({
     marginLeft: 12,
     padding: 6,
   },
+  title: {
+  fontSize: 24,
+  fontWeight: 'bold',
+  textAlign: 'center',
+  marginBottom: 10,
+  color: '#111827',
+},
 });

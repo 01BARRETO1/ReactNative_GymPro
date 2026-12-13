@@ -62,7 +62,7 @@ export default function AddRoutineScreen({ navigation, route }: any) {
 
         {/* Título */}
         <Text style={styles.title}>
-          {idToEdit ? 'Editar Rutina' : 'Nuevo Rutina'}
+          {idToEdit ? 'Editar Rutina' : 'Nueva Rutina'}
         </Text>
 
         {/* Etiqueta del campo Nombre */}
