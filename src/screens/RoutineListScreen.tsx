@@ -77,61 +77,73 @@ export default function RoutineListScreen({ navigation }: any) {
 
   );
 }
-
 const styles = StyleSheet.create({
   safeArea: {
-    flex: 1,
-    backgroundColor: '#F3F4F6',
-  },
-
-  header: {
-  alignItems: 'center',
-  paddingHorizontal: 20,
-  paddingVertical: 10,
+  flex: 1,
+  backgroundColor: '#E5E7EB',
 },
 
-  addButton: {
-    backgroundColor: '#DBEAFE',
-    padding: 8,
-    borderRadius: 50,
+  header: {
+    alignItems: 'center',
+    paddingHorizontal: 20,
+    paddingVertical: 15,
   },
 
-  card: {
-    backgroundColor: '#FFFFFF',
-    marginHorizontal: 15,
-    marginVertical: 8,
-    padding: 15,
-    borderRadius: 15,
+  addButton: {
+    backgroundColor: 'rgba(255,255,255,0.8)',
+    padding: 10,
+    borderRadius: 50,
 
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-
-    elevation: 4,
     shadowColor: '#000',
     shadowOffset: {
       width: 0,
-      height: 2,
+      height: 4,
     },
-    shadowOpacity: 0.15,
-    shadowRadius: 4,
+    shadowOpacity: 0.08,
+    shadowRadius: 8,
+
+    elevation: 4,
   },
+
+  card: {
+  backgroundColor: '#F8FAFC',
+
+  marginHorizontal: 15,
+  marginVertical: 10,
+  padding: 18,
+
+  borderRadius: 28,
+
+  flexDirection: 'row',
+  justifyContent: 'space-between',
+  alignItems: 'center',
+
+  shadowColor: '#000',
+  shadowOffset: {
+    width: 0,
+    height: 10,
+  },
+  shadowOpacity: 0.12,
+  shadowRadius: 20,
+
+  elevation: 10,
+},
 
   infoContainer: {
     flex: 1,
   },
 
   name: {
-    fontSize: 20,
+    fontSize: 21,
     fontWeight: 'bold',
-    color: '#111827',
-    marginBottom: 5,
+    color: '#1F2937',
+    marginBottom: 6,
   },
 
   detail: {
-    fontSize: 14,
+    fontSize: 15,
     color: '#6B7280',
-    marginBottom: 2,
+    marginBottom: 3,
   },
 
   actions: {
@@ -140,14 +152,19 @@ const styles = StyleSheet.create({
   },
 
   iconButton: {
-    marginLeft: 12,
-    padding: 6,
+    marginLeft: 14,
+    padding: 8,
+    borderRadius: 62,
+    backgroundColor: 'rgba(255, 255, 255, 0)',
   },
+
   title: {
-  fontSize: 24,
-  fontWeight: 'bold',
-  textAlign: 'center',
-  marginBottom: 10,
-  color: '#111827',
-},
+    fontSize: 28,
+    fontWeight: 'bold',
+    textAlign: 'center',
+    marginBottom: 10,
+    marginTop: 10,
+    color: '#1F2937',
+    letterSpacing: 1,
+  },
 });

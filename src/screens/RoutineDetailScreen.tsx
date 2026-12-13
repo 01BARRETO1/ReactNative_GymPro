@@ -15,7 +15,8 @@ export default function DetailScreen({route}:any) {
   return (
   <View style={styles.container}>
     <View style={styles.card}>
-      <Text style={styles.header}>
+
+      <Text style={styles.header} >
          💪 Rutina
       </Text>
 
@@ -45,77 +46,79 @@ export default function DetailScreen({route}:any) {
 );
 
 }
-
 const styles = StyleSheet.create({
   container: {
-    flex: 1,
-    backgroundColor: '#F3F4F6',
-    justifyContent: 'center',
-    alignItems: 'center',
-    padding: 20,
+  flex: 1,
+  backgroundColor: '#F8FAFC',
+  justifyContent: 'center',
+  alignItems: 'center',
+  padding: 20,
+},
+
+ card: {
+  width: '100%',
+  backgroundColor: '#FFFFFF',
+
+  borderRadius: 30,
+  padding: 25,
+
+  shadowColor: '#000',
+  shadowOffset: {
+    width: 0,
+    height: 15,
   },
+  shadowOpacity: 0.12,
+  shadowRadius: 24,
 
-  card: {
-    width: '100%',
-    backgroundColor: '#FFFFFF',
-    borderRadius: 20,
-    padding: 25,
-
-    elevation: 8,
-
-    shadowColor: '#000',
-    shadowOffset: {
-      width: 0,
-      height: 4,
-    },
-    shadowOpacity: 0.15,
-    shadowRadius: 8,
-  },
+  elevation: 12,
+},
 
   header: {
-    fontSize: 22,
+    fontSize: 24,
     fontWeight: 'bold',
     textAlign: 'center',
-    color: '#111827',
+    color: '#1F2937',
     marginBottom: 25,
   },
 
   name: {
-    fontSize: 28,
+    fontSize: 30,
     fontWeight: 'bold',
-    color: '#2563EB',
+    color: '#111827',
     textAlign: 'center',
   },
 
   price: {
-    fontSize: 24,
-    fontWeight: 'bold',
-    color: '#a38b16',
+    fontSize: 22,
+    fontWeight: '600',
+    color: '#6B7280',
     textAlign: 'center',
     marginTop: 10,
   },
 
   divider: {
     height: 1,
-    backgroundColor: '#E5E7EB',
+    backgroundColor: '#D1D5DB',
     marginVertical: 20,
   },
 
   label: {
-    fontSize: 16,
+    fontSize: 14,
     fontWeight: 'bold',
-    color: '#6B7280',
+    color: '#9CA3AF',
     marginBottom: 8,
+    textTransform: 'uppercase',
+    letterSpacing: 1,
   },
 
   description: {
     fontSize: 17,
-    color: '#111827',
+    color: '#374151',
     lineHeight: 25,
   },
 
   date: {
     fontSize: 16,
-    color: '#374151',
+    color: '#6B7280',
   },
 });
